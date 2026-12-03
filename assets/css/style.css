@@ -1,0 +1,31 @@
+body {
+    font-size: 15px;
+}
+
+.navbar-brand {
+    letter-spacing: .5px;
+}
+
+.card {
+    border: 0;
+    border-radius: 10px;
+}
+
+.card-header {
+    border-radius: 10px 10px 0 0 !important;
+}
+
+.table th,
+.table td {
+    padding: .65rem .75rem;
+    vertical-align: middle;
+}
+
+.table td .btn + form {
+    margin-left: 4px;
+}
+
+.footer {
+    background: #212529;
+    color: #adb5bd;
+}

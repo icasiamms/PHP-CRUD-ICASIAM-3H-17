@@ -6,9 +6,9 @@ A web-based Student Information Management System (SIMS) built with PHP, MySQL, 
 
 | | |
 |---|---|
-| Group number | _fill in_ |
-| Section | _fill in_ |
-| GitHub repository | https://github.com/YOUR-USERNAME/PHP-CRUD-GROUP-SECTION-GROUPNUMBER |
+| Group number | 17 |
+| Section | 3H |
+| GitHub repository | https://github.com/icasiamms/PHP-CRUD-ICASIAM-3H-9 |
 
 ## Member and responsibilities
 

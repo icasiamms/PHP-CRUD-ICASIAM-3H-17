@@ -6,7 +6,7 @@ A web-based Student Information Management System (SIMS) built with PHP, MySQL, 
 
 | | |
 |---|---|
-| Group number | 17 |
+| Group number | 10 |
 | Section | 3H |
 | GitHub repository | https://github.com/icasiamms/PHP-CRUD-ICASIAM-3H-17 |
 
@@ -54,22 +54,6 @@ php-crud/
 ├── TESTING.md           Test cases and results (Part 4)
 └── README.md
 ```
-
-## Database installation
-
-1. Open the **XAMPP Control Panel** and start **Apache** and **MySQL**.
-2. Go to http://localhost/phpmyadmin.
-3. Click the **Import** tab, choose `database.sql`, and click **Go**.
-   (Or open the **SQL** tab, paste the contents of `database.sql`, and click **Go**.)
-4. Run `SELECT * FROM students;` to check that three sample records appear.
-
-The database is named `student_management` and has one table, `students`.
-
-## Running the application
-
-1. Copy the `php-crud` folder into your XAMPP `htdocs` folder (for example `C:\xampp\htdocs\php-crud`).
-2. If your MySQL `root` account has a password, update `$password` in `db.php`.
-3. Open http://localhost/php-crud/ to use the application.
 
 ## Features
 
